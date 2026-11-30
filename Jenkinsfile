@@ -46,7 +46,7 @@ pipeline {
       }
       steps {
         container('buildkitd') {
-          dir('project/diaries-client') {
+          dir('project/diaries-editor') {
             withCredentials([
               usernamePassword(
                 credentialsId: 'docker-registry-creds',
