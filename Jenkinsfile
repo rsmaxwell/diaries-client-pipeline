@@ -42,7 +42,7 @@ pipeline {
       environment {
         IMAGE_REGISTRY  = 'docker.io'
         IMAGE_NAMESPACE = 'rsmaxwell'
-        IMAGE_NAME      = 'diaries-client'
+        IMAGE_NAME      = 'diaries-editor'
       }
       steps {
         container('buildkitd') {
