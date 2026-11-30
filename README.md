@@ -1,4 +1,4 @@
-# diaries-client-pipeline
+# diaries-editor-pipeline
 
 This repository contains the Jenkins pipeline used to build the production Docker image for `rsmaxwell/diaries-client`.
 
